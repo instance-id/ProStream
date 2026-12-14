@@ -2,6 +2,16 @@
 
 Release history and changes for ProStream.
 
+## [0.8.0] - 2026-12-13
+
+- Changed: Unity 6.7 compatibility update
+- Fixed: Pass component handles by reference in subscene diagnostics
+- Fixed: Use GetSharedComponent for subscene diagnostic collection
+
+## [0.7.1] - 2026-11-22
+
+- Fixed: Missing file message during setup process
+
 ## [0.7.0] - 2026-10-16
 
 - Added: DataObjects workflow for repeated prefab content. Converts placed prefab instances into compact prefab-reference + transform-buffer SubScenes instead of cloning full hierarchies, reducing build size and runtime memory
